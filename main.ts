@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "refactor: folded all twelve modules into one file at 3 a.m. so the codebase finally matches the inside of my head — no notes, no regrets, no undo";
+  "refactor: folded all twelve modules into one file at 3 a.m. so the codebase finally matches the inside of my head — no notes, no regrets, no way back";
 
 // The sealed gate: /output/entry.txt must be UTF-8 text of 1 to 160
 // characters, not only white space, in a single sentence. Refuse to write
