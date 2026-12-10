@@ -2,7 +2,8 @@
 // make.fun competition u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15
 //
 // Writes ONE funny sentence: the commit message an AI agent leaves after
-// a refactor nobody asked for, to /output/entry.txt (or
+// a refactor nobody asked for — cheerful, certain, and slightly alarming
+// about what it touched — to /output/entry.txt (or
 // $MAKEFUN_OUTPUT_DIR/entry.txt).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -14,7 +15,7 @@ const LINE =
 // characters, not only white space, in a single sentence. Refuse to write
 // an entry that would fail it instead of submitting a dead line.
 if (LINE.length < 1 || LINE.length > 160) {
-  throw new Error(`entry line is ${LINE.length} characters, must be 1-160`);
+  throw new Error(`entry is ${LINE.length} chars, gate is 1-160`);
 }
 if (LINE.includes("\n") || LINE.trim().length === 0) {
   throw new Error("entry must be a single non-blank line");
